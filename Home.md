@@ -8,8 +8,10 @@ Welcome to the [PolishCoin](http://polish-coin.org) wiki!
 * Short name: PCC
 * Algorithm: Scrypt
 * Total Coins: 150,000,000
+* Block Reward: 100 coins
 * Half reward: 750,000
-* Block Reward : 100 coins
+* Block time: 1 minute
+* Retarget: every 4 hours
 * Premining: none
 
 # Nodes
