@@ -1,6 +1,6 @@
-Welcome to the [PolishCoin](http://polish-coin.org) wiki!
+Welcome to the [PolishCoin](http://e-waluty.net.pl/coins/polishcoin) wiki!
 
-[[Download for Windows](http://e-waluty.net.pl/download.php?download=wallet)]
+[[Download for Windows](http://e-waluty.net.pl/downloads/pcc)]
 [[Old repository](https://github.com/polishcoin/polishcoin)]
 
 # Parameters
@@ -18,15 +18,11 @@ Welcome to the [PolishCoin](http://polish-coin.org) wiki!
 ```
 addnode=pl.e-waluty.net.pl
 addnode=fr.e-waluty.net.pl
-addnode=212.106.139.138
-addnode=188.165.2.147
-addnode=86.63.85.98
 ```
 
 # Pools
-* [E-waluty](http://e-waluty.net.pl:81)
-* [Pepeo](http://polish-altcoins.org/)
+* [E-waluty](http://pool.e-waluty.net.pl)
 
 # Explorers
 * [Explorer 1](http://explorer.e-waluty.net.pl/PCC/)
-* [Explorer 2 (abe)](http://abe.explorer.e-waluty.net.pl:81/chain/PolishCoin)
+* [Explorer 2](http://pcc.explorer.e-waluty.net.pl)
